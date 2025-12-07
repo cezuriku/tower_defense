@@ -1,0 +1,24 @@
+[gd_scene load_steps=2 format=3 uid="uid://cbo0lp3ou2o8h"]
+
+[ext_resource type="Script" uid="uid://b7pg20ddakras" path="res://main.gd" id="1_ig7tw"]
+
+[node name="Node2D" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_ig7tw")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_right = 333.0
+offset_bottom = 40.0
+alignment = 1
+
+[node name="DebugMessage" type="LineEdit" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Button" type="Button" parent="HBoxContainer"]
+layout_mode = 2
+text = "Send"
+
+[connection signal="pressed" from="HBoxContainer/Button" to="." method="_on_button_pressed"]
